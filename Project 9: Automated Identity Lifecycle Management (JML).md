@@ -1,4 +1,4 @@
-# Project 9: Automated Identity Lifecycle Management (JML) in Microsoft Entra
+# Project 9: Automated Identity Lifecycle Management (JML) in Microsoft Entra (ON HOLD)
 
 If you've made it this far into this project, you know that we're going to the use the same 5 users and groups. It hasn't changed at all, but this time we're going to use PowerShell for this project. If PowerShell doesn't work for you, then it is fitting to use the Azure Cloud Shell by accessing their portal and logging into your administrator account. 
 
